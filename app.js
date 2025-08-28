@@ -25,7 +25,7 @@ function initGame() {
     
     
     cells.forEach((cell, index) => {
-        console.log(cell,index);
+       
         
         
         cell.addEventListener('click', () => handleCellClick(index));
@@ -136,6 +136,7 @@ function newGame() {
 
 // Start the game when DOM is loaded
 document.addEventListener('DOMContentLoaded', initGame);
+
 
 
 
